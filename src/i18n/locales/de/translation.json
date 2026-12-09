@@ -336,10 +336,15 @@
         "none": "Keine Tastenkürzel konfiguriert",
         "notFound": "Tastenkürzel nicht gefunden",
         "pressKeys": "Tasten drücken...",
+        "unset": "Nicht belegt",
         "bindings": {
           "transcribe": {
             "name": "Transkriptions-Tastenkürzel",
             "description": "Das Tastenkürzel zum Aufnehmen und Transkribieren deiner Stimme."
+          },
+          "transcribe_alt": {
+            "name": "Zweites Transkriptions-Tastenkürzel",
+            "description": "Eine zusätzliche Taste oder Maustaste, die ebenfalls aufnimmt und transkribiert."
           },
           "cancel": {
             "name": "Abbrechen-Tastenkürzel",

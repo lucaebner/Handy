@@ -977,6 +977,19 @@ pub fn get_default_settings() -> AppSettings {
             current_binding: default_shortcut.to_string(),
         },
     );
+    // Optional second trigger for the same transcribe action (e.g. a mouse
+    // button). Empty by default: nothing is registered until the user sets it.
+    bindings.insert(
+        "transcribe_alt".to_string(),
+        ShortcutBinding {
+            id: "transcribe_alt".to_string(),
+            name: "Second Transcribe Shortcut".to_string(),
+            description: "An additional key or mouse button that also records and transcribes."
+                .to_string(),
+            default_binding: String::new(),
+            current_binding: String::new(),
+        },
+    );
     #[cfg(target_os = "windows")]
     let default_post_process_shortcut = "ctrl+shift+space";
     #[cfg(target_os = "macos")]

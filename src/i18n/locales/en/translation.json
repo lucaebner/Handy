@@ -336,10 +336,15 @@
         "none": "No shortcuts configured",
         "notFound": "Shortcut not found",
         "pressKeys": "Press keys...",
+        "unset": "Not set",
         "bindings": {
           "transcribe": {
             "name": "Transcribe Shortcut",
             "description": "The keyboard shortcut to record and transcribe your voice."
+          },
+          "transcribe_alt": {
+            "name": "Second Transcribe Shortcut",
+            "description": "An additional key or mouse button that also records and transcribes."
           },
           "cancel": {
             "name": "Cancel Shortcut",
